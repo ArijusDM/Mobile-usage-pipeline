@@ -1,0 +1,4 @@
+session_id,site_id,usage_data,usage_mb
+S1,V01,2026-12-01,100
+S2,V02,2026-12-01,250
+S3,K01,2026-12-01,80
